@@ -4,7 +4,7 @@
   "name": "Strawberry Music Player",
   "description": "Play and organize a local music collection.",
   "version": "1.2.18",
-  "image": "ghcr.io/containerpak/strawberry@sha256:99ae1a464821e34d05840a88db1ddd3c65f1fb824ca58c0151e84e7ca08c59e2",
+  "image": "ghcr.io/containerpak/strawberry@sha256:e5eda0a5ade036a543fa1431f8197a9f3a8c4647a41caf648c591da700aefbf7",
   "binaries": [
     "/usr/bin/strawberry"
   ],
